@@ -1,0 +1,127 @@
+/* ===== ESTILO GERAL DOS POPUPS ===== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: none;
+  z-index: 100;
+  backdrop-filter: blur(3px);
+}
+
+.card {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  width: 380px;
+  max-width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  display: none;
+  z-index: 200;
+  font-family: "Inter", sans-serif;
+  opacity: 1;
+  animation: fadeIn 0.25s ease-out;
+}
+
+/* Animação de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -45%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Título */
+.card h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1c1c1c;
+  margin-bottom: 20px;
+}
+
+/* Botão de fechar (✖) */
+.fechar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #555;
+  transition: color 0.2s;
+}
+.fechar:hover {
+  color: #000;
+}
+
+/* Botões de escolha dentro dos popups */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s;
+}
+.btn:hover {
+  background-color: #0b5ed7;
+}
+
+/* ===== FORMULÁRIOS ===== */
+.form-cadastro {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+}
+
+.form-cadastro label {
+  font-weight: 600;
+  color: #333;
+}
+
+.form-cadastro input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-cadastro input:focus {
+  border-color: #0d6efd;
+}
+
+.form-cadastro button {
+  margin-top: 15px;
+  background-color: #198754;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.form-cadastro button:hover {
+  background-color: #157347;
+}

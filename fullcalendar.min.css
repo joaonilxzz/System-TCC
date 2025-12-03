@@ -1,0 +1,67 @@
+/*!
+FullCalendar v6.1.15
+Docs & License: https://fullcalendar.io
+(c) 2024 Adam Shaw
+*/
+.fc, .fc table { border-collapse: collapse; border-spacing: 0; }
+.fc table { table-layout: fixed; }
+.fc tbody td, .fc tbody th { border: 1px solid #ddd; padding: 0; vertical-align: top; }
+.fc { direction: ltr; text-align: left; }
+.fc-direction-ltr .fc-scrollgrid-sync-inner { align-items: stretch; }
+.fc-direction-rtl { direction: rtl; }
+.fc-direction-rtl .fc-scrollgrid-sync-inner { align-items: stretch; }
+.fc-theme-standard .fc-scrollgrid { border: 1px solid #ddd; }
+.fc-scrollgrid { display: flex; flex-direction: column; height: 100%; }
+.fc-scrollgrid-section { position: relative; }
+.fc-scrollgrid-section-header td, .fc-scrollgrid-section-header th { border-bottom-width: 0; }
+.fc-scrollgrid-section-body>td { border-bottom-width: 0; }
+.fc-scrollgrid-section-footer td { border-top-width: 0; }
+.fc-scrollgrid-section table { width: 100%; }
+.fc-col-header, .fc-daygrid-header { border-bottom: 1px solid #ddd; }
+.fc-col-header-cell { padding: 5px; text-align: center; vertical-align: middle; }
+.fc-col-header-cell .fc-scrollgrid-sync-inner { padding: 4px 0; }
+.fc-scrollgrid-sync-table { width: 100%; }
+.fc-theme-standard td, .fc-theme-standard th { border-color: #ddd; }
+.fc-scrollgrid-shrink .fc-scrollgrid-sync-inner { height: 100%; }
+.fc-daygrid { width: 100%; }
+.fc-daygrid-body { position: relative; z-index: 1; }
+.fc-daygrid-day-top { display: flex; justify-content: flex-end; padding: 4px; }
+.fc-daygrid-day-number { font-size: 14px; font-weight: 600; margin: 0 2px; }
+.fc-day-other .fc-daygrid-day-number { opacity: .3; }
+.fc-daygrid-day-events { position: relative; z-index: 2; min-height: 20px; }
+.fc-daygrid-event { margin: 1px 2px; padding: 2px 4px; background: #3788d8; color: #fff; border-radius: 3px; font-size: 12px; overflow: hidden; text-overflow: ellipsis; }
+.fc-daygrid-event-dot { display: none; }
+.fc-timegrid { display: flex; flex-direction: column; height: 100%; border: 1px solid #ddd; }
+.fc-timegrid-col { flex: 1; min-width: 0; }
+.fc-timegrid-divider { border-left: 1px solid #ddd; }
+.fc-timegrid-slot { height: 2.5em; border-bottom: 1px solid #eee; }
+.fc-timegrid-axis { text-align: right; padding: 2px 4px; white-space: nowrap; }
+.fc-timegrid-event { position: absolute; z-index: 3; border: 1px solid #3788d8; background: rgba(55,136,216,.85); padding: 2px; font-size: 12px; border-radius: 3px; overflow: hidden; }
+.fc-timegrid-event .fc-event-time { font-weight: bold; }
+.fc-timegrid-event .fc-event-title { white-space: normal; }
+.fc-v-event { overflow: hidden; }
+.fc-day-today { background: #f4faff; }
+.fc-toolbar { display: flex; justify-content: space-between; align-items: center; padding: 10px; }
+.fc-toolbar-title { font-size: 18px; font-weight: bold; }
+.fc-button { padding: 5px 10px; background: #3788d8; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+.fc-button:hover { background: #2f73ba; }
+.fc-button:disabled { opacity: .3; cursor: default; }
+.fc-event { cursor: pointer; }
+.fc-daygrid-more-link { color: #3788d8; font-size: 12px; }
+.fc-popover { position: absolute; z-index: 4; background: #fff; border: 1px solid #ddd; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,.15); padding: 4px; }
+.fc-popover-header { padding: 4px; font-weight: bold; border-bottom: 1px solid #ddd; }
+.fc-popover-body { max-height: 150px; overflow-y: auto; padding: 4px; }
+.fc-theme-standard .fc-daygrid-event { border: none; }
+.fc-theme-standard .fc-timegrid-slot-label { font-size: 12px; color: #555; }
+.fc-theme-standard .fc-scrollgrid { border-color: #ddd; }
+.fc .fc-highlight { background: rgba(55,136,216,.1); }
+.fc .fc-now-indicator { border-color: red; }
+.fc .fc-now-indicator-arrow { border-top-color: red; }
+.fc .fc-now-indicator-line { border-color: red; }
+.fc-event.fc-event-start { border-start-start-radius: 3px; border-end-start-radius: 3px; }
+.fc-event.fc-event-end { border-start-end-radius: 3px; border-end-end-radius: 3px; }
+.fc-h-event { display: block; border: 1px solid #3788d8; background: rgba(55,136,216,.85); padding: 0 4px; border-radius: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fc-daygrid-event-harness { position: relative; }
+.fc-daygrid-event-harness .fc-h-event { position: relative; }
+.fc-daygrid-day-bg { z-index: 1; }
+.fc-day-disabled { background: #fafafa; }

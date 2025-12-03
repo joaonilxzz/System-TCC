@@ -1,0 +1,60 @@
+/* popup.css - estilos para agenda, modais e legendas */
+:root{
+  --blue:#004aad;
+  --blue-dark:#003b8a;
+  --green:#27ae60;
+  --red:#e74c3c;
+  --bg:#eef1f7;
+  --card:#ffffff;
+  --muted:#707070;
+}
+
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, sans-serif;background:var(--bg);margin:0;color:#222}
+.ma-header{background:var(--blue);color:#fff;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 3px 8px rgba(0,0,0,.12)}
+.ma-title{font-weight:700;font-size:18px}
+.ma-user{font-size:14px;opacity:.95}
+
+.ma-container{width:92%;margin:22px auto}
+.card-agenda{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,.06)}
+
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.btn{border:0;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.ghost{background:transparent;border:1px solid var(--blue);color:var(--blue)}
+.btn.danger{background:var(--red);color:#fff}
+.btn:hover{opacity:.95}
+
+/* calendar container */
+#calendar{min-height:640px;border-radius:10px;padding:8px}
+
+/* legend */
+.legend{display:flex;gap:10px;align-items:center}
+.legend .item{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.legend .dot{width:12px;height:12px;border-radius:3px;display:inline-block}
+.legend .dot.green{background:var(--green)}
+.legend .dot.red{background:var(--red)}
+
+/* modal overlay */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.35);z-index:999}
+
+/* modal */
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:420px;background:var(--card);border-radius:12px;box-shadow:0 12px 40px rgba(2,6,23,.2);z-index:1000;padding:14px;max-width:calc(100% - 40px)}
+.modal-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.modal-header h3{margin:0;font-size:18px;color:var(--blue-dark)}
+.btn-close{background:transparent;border:0;font-size:20px;cursor:pointer;color:var(--muted)}
+
+.form-row{margin-bottom:10px}
+.form-row label{display:block;font-weight:600;margin-bottom:6px;color:#333}
+.form-row input[type=date],
+.form-row input[type=time],
+.form-row select{width:100%;padding:8px;border:1px solid #d7dbe0;border-radius:8px}
+
+.form-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.form-actions .btn{padding:8px 12px}
+
+/* small responsive */
+@media(max-width:520px){
+  .modal{width:92%}
+  #calendar{min-height:520px}
+}
